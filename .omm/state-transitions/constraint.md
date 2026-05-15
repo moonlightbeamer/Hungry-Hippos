@@ -1,0 +1,1 @@
+No reset state exists. Once GAME OVER is entered and the while(1) is reached, the only way to restart is a physical power cycle or board reset. The Uno circulation controller mirrors this: it runs the ball mechanism while it receives 1, and stops when it receives 0.

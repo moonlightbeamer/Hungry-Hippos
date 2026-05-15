@@ -1,0 +1,1 @@
+loop() block entered when gameOver == true (returned by countdown()). Shows coolDownMsg() on both LCDs, calls spinBackToZero() for both steppers (blocking, returns when within 0.5° of start angle), then compares points1 vs points2 and calls win()/loss() or tie() on both LCDs. Transitions to HALTED by entering while(1).

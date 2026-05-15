@@ -1,0 +1,1 @@
+sample_scaled_RGB() in sensor.cpp. Maps raw 16-bit sensor values to the 0–255 range using Arduino map() with per-sensor min/max bounds (redMin_1/redMax_1, etc.), then clamps with constrain(). The min/max bounds come from a prior calibration run and are hard-coded in main.ino.

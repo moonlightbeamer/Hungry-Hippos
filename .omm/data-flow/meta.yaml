@@ -1,0 +1,16 @@
+created: 2026-05-15T05:59:47.317Z
+updated: 2026-05-15T05:59:58.482Z
+update_count: 3
+last_field: constraint
+git_commit: 39e64ce
+git_branch: kiro
+children:
+  - ball
+  - calibration
+  - color-result
+  - hex-display
+  - lcd-display
+  - raw-scaling
+  - rgb-sensor
+  - score-state
+  - voting

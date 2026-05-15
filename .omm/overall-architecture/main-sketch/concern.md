@@ -1,0 +1,1 @@
+A halting test stub is currently active in setup(): points1 is hard-coded to -5 and a while(1) loop prevents the sketch from reaching loop(). Must be reverted before normal operation. This was added for the negative-score bug exploration task (spec: .kiro/specs/negative-score-display-fix/).

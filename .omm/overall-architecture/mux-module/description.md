@@ -1,0 +1,1 @@
+Covers mux.cpp and mux.h. Single function: TCAsel(uint8_t i2c_bus) writes a bitmask (1 << i2c_bus) to the TCA9548A at address 0x70, activating that I2C channel. Valid channels 0–7; values > 7 are ignored. Called before every I2C peripheral access to route communication to the correct player's device chain. Player 1 = channel 2, player 2 = channel 7.

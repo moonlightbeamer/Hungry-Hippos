@@ -1,0 +1,1 @@
+Global integers points1 and points2 in main.ino. Mutated in-place by classify() (points += pointsPerColor[best]). Read at game-end for win/loss/tie comparison. No floor or ceiling — scores can go negative if enough RED balls are detected.

@@ -1,0 +1,1 @@
+Per-sensor const arrays in main.ino: colorAvgR_1[], colorAvgG_1[], colorAvgB_1[] (sensor 1) and equivalents for sensor 2. Each array has NUM_COLORS=8 entries representing the average scaled RGB reading for that color during calibration. Updated by running the calibration sketch in Detection-Display/colour sensing/ball rgb analysis/ and pasting new values here.

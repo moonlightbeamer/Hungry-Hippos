@@ -1,0 +1,22 @@
+graph LR
+    classDef entry fill:#89b4fa,stroke:#89b4fa,color:#1e1e2e
+    classDef store fill:#a6e3a1,stroke:#a6e3a1,color:#1e1e2e
+    classDef external fill:#585b70,stroke:#585b70,color:#cdd6f4
+
+    main-sketch["Main Sketch\nDetection-Display/main/main.ino"]:::entry
+    sensor-module["Sensor Module\nDetection-Display/main/sensor.cpp"]
+    motor-module["Motor Module\nDetection-Display/main/spin.cpp"]
+    display-module["Display Module\nDetection-Display/main/lcd.cpp + points.cpp"]
+    timer-module["Timer Module\nDetection-Display/main/countdown.cpp"]
+    mux-module["I2C Mux Module\nDetection-Display/main/mux.cpp"]
+    hardware["Hardware Peripherals\nI2C bus devices"]:::external
+
+    main-sketch -->|"calls classify()"| sensor-module
+    main-sketch -->|"calls spinRevs(), spinBackToZero()"| motor-module
+    main-sketch -->|"calls gameScreen(), win(), loss()"| display-module
+    main-sketch -->|"calls countdown()"| timer-module
+    main-sketch -->|"calls TCAsel() before every I2C op"| mux-module
+    mux-module -->|"selects channel on TCA9548A"| hardware
+    sensor-module -->|"reads SFE_ISL29125 via I2C"| hardware
+    motor-module -->|"reads AS5600 encoder via I2C"| hardware
+    display-module -->|"writes 7-seg + Grove LCD via I2C"| hardware

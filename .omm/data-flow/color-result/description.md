@@ -1,0 +1,1 @@
+The index into colorNames[] and pointsPerColor[] produced by the voting step. colorNames[] = {"NO BALL","YELLOW","WHITE","RED","PINK","PURPLE","GREEN","ORANGE"}. pointsPerColor[] = {0, 5, 5, -5, 5, 5, 10, 5} — RED is the only negative-scoring color (-5). GREEN scores highest (10).

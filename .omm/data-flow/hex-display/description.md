@@ -1,0 +1,1 @@
+Adafruit 7-segment display (Adafruit_7segment). display_points() in points.cpp manually decomposes the score into four digit positions (thousands, hundreds, tens, ones) using % and / and writes each with writeDigitNum(). Broken for negative inputs — see active bugfix spec.

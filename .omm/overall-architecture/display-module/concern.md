@@ -1,0 +1,1 @@
+display_points() uses C++ % on the raw signed integer. For negative scores (possible when RED ball awards -5 points), % returns a negative remainder, causing writeDigitNum to receive negative values it cannot render — display shows blank or garbled segments. Fix: take abs(points) first, then render a minus-sign raw byte (0x40) in the leading digit position when negative.

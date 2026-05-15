@@ -1,0 +1,1 @@
+classify() allocates a counts array on the heap (new unsigned int[NUM_COLORS]) on every call and deletes it at the end. On an Arduino Mega with 8 KB SRAM and no memory safety, repeated alloc/free over a long game session risks heap fragmentation. A static or stack-allocated fixed-size array (NUM_COLORS is a compile-time constant of 8) would be safer.

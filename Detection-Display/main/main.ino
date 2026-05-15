@@ -259,6 +259,12 @@ void setup() {
   hex_timer2.begin(0x73);   // for hex_points1 display
   hex_points2.begin(0x75);  // for hex_points2 display
 
+  // ===== BUG EXPLORATION TEST (Task 1) — REVERT BEFORE SHIPPING =====
+  points1 = -5;  // TEST CASE 1: change to -15 or -100 for subsequent cases
+  display_points(points1, hex_points1);
+  while (1);  // halt here so display stays visible
+  // ===== END BUG EXPLORATION TEST =====
+
   // /***INITIALIZE RGB SENSORS***/
   // MAR1
   TCAsel(player1);  // select 2 I2C bus for sensor 1

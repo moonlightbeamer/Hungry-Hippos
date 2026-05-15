@@ -1,0 +1,12 @@
+created: 2026-05-15T06:01:02.073Z
+updated: 2026-05-15T06:01:11.869Z
+update_count: 3
+last_field: constraint
+git_commit: 39e64ce
+git_branch: kiro
+children:
+  - game-over
+  - halted
+  - playing
+  - power-on
+  - waiting

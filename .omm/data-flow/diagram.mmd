@@ -1,0 +1,22 @@
+graph LR
+    classDef entry fill:#89b4fa,stroke:#89b4fa,color:#1e1e2e
+    classDef store fill:#a6e3a1,stroke:#a6e3a1,color:#1e1e2e
+
+    ball["Physical Ball\n(color input)"]:::entry
+    rgb-sensor["RGB Sensor\nSFE_ISL29125"]
+    raw-scaling["Raw → Scaled\nsensor.cpp: sample_scaled_RGB()"]
+    voting["Voting Window\nsensor.cpp: classify()"]
+    calibration["Calibration Arrays\nmain.ino: colorAvgR/G/B[]"]:::store
+    color-result["Color Result\ncolorNames[] + pointsPerColor[]"]
+    score-state["Score State\nmain.ino: points1 / points2"]:::store
+    hex-display["7-seg Score Display\nAdafruit_7segment"]
+    lcd-display["LCD Display\nGrove rgb_lcd"]
+
+    ball -->|"passes under sensor"| rgb-sensor
+    rgb-sensor -->|"raw 16-bit R/G/B"| raw-scaling
+    raw-scaling -->|"scaled 0-255 R/G/B"| voting
+    calibration -->|"per-color avg RGB + pointsPerColor[]"| voting
+    voting -->|"nearest color by Euclidean distance"| color-result
+    color-result -->|"pointsPerColor[best] added"| score-state
+    score-state -->|"display_points()"| hex-display
+    score-state -->|"win/loss/tie at game end"| lcd-display

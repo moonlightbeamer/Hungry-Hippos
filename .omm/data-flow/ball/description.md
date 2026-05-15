@@ -1,0 +1,1 @@
+Physical colored ball placed into the wheel. The system supports 7 scored colors (YELLOW, WHITE, RED, PINK, PURPLE, GREEN, ORANGE) plus a NO BALL baseline. Color is determined entirely by the RGB sensor reading; there is no separate ball-presence detector.

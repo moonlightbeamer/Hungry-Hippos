@@ -1,0 +1,1 @@
+Grove rgb_lcd. At game end, win() sets backlight green and prints "You won!" + score; loss() sets red and prints "You lost!" + score; tie() sets blue and prints "Tie!" + score. During play, gameScreen() shows "TIME | POINTS" layout. The LCD backlight is initialized white in setup().

@@ -1,0 +1,13 @@
+graph TD
+    classDef entry fill:#89b4fa,stroke:#89b4fa,color:#1e1e2e
+
+    power-on["Power On\nsetup()"]:::entry
+    waiting["WAITING\nloop(): start == false"]
+    playing["PLAYING\nloop(): start == true, gameOver == false"]
+    game-over["GAME OVER\nloop(): gameOver == true"]
+    halted["HALTED\nwhile(1) — winner shown"]
+
+    power-on -->|"peripherals init complete"| waiting
+    waiting -->|"startingMessage() returns true\n(3-2-1-GO on LCD)"| playing
+    playing -->|"countdown() returns true\n(remainingSeconds == 0)"| game-over
+    game-over -->|"spinBackToZero() + win/loss/tie shown\nUno signalled with 0"| halted

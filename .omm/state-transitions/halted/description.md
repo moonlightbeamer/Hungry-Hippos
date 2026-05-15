@@ -1,0 +1,1 @@
+Permanent while(1) loop at the end of the GAME OVER block. Repeatedly sends Wire byte 0 to Uno I2C address 9 to stop ball circulation. No exit condition — the game is over and displays remain on the win/loss/tie screen until the board is power-cycled.

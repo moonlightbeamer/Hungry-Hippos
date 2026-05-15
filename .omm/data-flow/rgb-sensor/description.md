@@ -1,0 +1,1 @@
+SFE_ISL29125 RGB color sensor. Reads raw 16-bit light intensity values per channel (red, green, blue). Returns 0 on first sample after power-on (void sample) — remove_void_sample() discards this before the game loop starts. Two sensors, one per player, each on their own TCA9548A mux channel.

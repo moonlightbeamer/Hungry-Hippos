@@ -1,0 +1,14 @@
+created: 2026-05-15T05:57:17.163Z
+updated: 2026-05-15T05:58:18.982Z
+update_count: 5
+last_field: concern
+git_commit: 39e64ce
+git_branch: kiro
+children:
+  - display-module
+  - hardware
+  - main-sketch
+  - motor-module
+  - mux-module
+  - sensor-module
+  - timer-module

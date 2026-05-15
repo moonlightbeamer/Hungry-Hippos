@@ -1,0 +1,1 @@
+loop() block entered when start == false. Calls startingMessage(lcd1) then startingMessage(lcd2), each of which displays a 3-2-1-GO sequence with 1-second delays and returns true. Both calls set start = true, transitioning to PLAYING on the next loop() iteration. Note: both calls block for 3 seconds each — the pre-game display takes 6 total seconds.
